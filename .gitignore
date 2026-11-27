@@ -10,7 +10,6 @@ yarn-error.log*
 .env.*.local
 
 # Vite / Build
-dist/
 dist-ssr/
 *.local
 
