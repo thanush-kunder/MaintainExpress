@@ -1,0 +1,23 @@
+{
+  "name": "maintainxpress",
+  "version": "1.0.0",
+  "description": "MaintainXpress – Unified Single Local Server Maintenance Platform",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "npm run build --prefix client",
+    "setup": "npm install --prefix server && npm install --prefix client && npm run build",
+    "test": "node server/test_workflow.js",
+    "dev:server": "node --watch server/server.js",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "keywords": [
+    "maintenance",
+    "mern",
+    "workflow",
+    "apartment-management",
+    "facilities"
+  ],
+  "author": "MaintainXpress Team",
+  "license": "MIT"
+}
